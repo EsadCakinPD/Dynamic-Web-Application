@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+
+        <div class="logo">
+            Dynamic Web App
+        </div>
+
+        <nav id="mainNavigation">
+
+            <a href="dashboard.html" data-menu="home">
+                Home
+            </a>
+
+            <a href="profile.html" data-menu="profile">
+                Profile
+            </a>
+
+            <a href="personal-info.html" data-menu="personal">
+                Personal Information
+            </a>
+
+            <a href="index.html" id="logoutLink">
+                Logout
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main class="home-container">
+
+        <section class="hero-section">
+
+            <h1>Dashboard</h1>
+
+            <p id="welcomeMessage">
+                Welcome to your dashboard.
+            </p>
+
+
+            <div class="dashboard-actions">
+
+                <a href="profile.html" class="btn primary-btn">
+                    View Profile
+                </a>
+
+                <a href="personal-info.html" class="btn secondary-btn">
+                    Find Personal Information
+                </a>
+
+            </div>
+
+
+            <div class="theme-section">
+
+                <h2>Choose Theme</h2>
+
+                <div class="theme-buttons">
+
+                    <button
+                        type="button"
+                        class="theme-btn blue-theme"
+                        data-theme="blue">
+                        Blue
+                    </button>
+
+                    <button
+                        type="button"
+                        class="theme-btn red-theme"
+                        data-theme="red">
+                        Red
+                    </button>
+
+                    <button
+                        type="button"
+                        class="theme-btn green-theme"
+                        data-theme="green">
+                        Green
+                    </button>
+
+                    <button
+                        type="button"
+                        class="theme-btn purple-theme"
+                        data-theme="purple">
+                        Purple
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-settings">
+
+                <h2>Menu Preferences</h2>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        class="menu-toggle"
+                        data-menu-item="home"
+                        checked>
+                    Home
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        class="menu-toggle"
+                        data-menu-item="profile"
+                        checked>
+                    Profile
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        class="menu-toggle"
+                        data-menu-item="personal"
+                        checked>
+                    Personal Information
+                </label>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            &copy; 2026 Dynamic Web Application
+        </p>
+
+    </footer>
+
+
+    <script src="js/theme.js"></script>
+    <script src="js/navigation.js"></script>
+
+</body>
+</html>

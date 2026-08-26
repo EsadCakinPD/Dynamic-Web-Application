@@ -1,0 +1,34 @@
+[
+    {
+        "id": "1001",
+        "firstName": "John",
+        "lastName": "Smith",
+        "email": "john.smith@example.com",
+        "phone": "07123456789",
+        "department": "IT"
+    },
+    {
+        "id": "1002",
+        "firstName": "Emily",
+        "lastName": "Johnson",
+        "email": "emily.johnson@example.com",
+        "phone": "07234567890",
+        "department": "Marketing"
+    },
+    {
+        "id": "1003",
+        "firstName": "Michael",
+        "lastName": "Brown",
+        "email": "michael.brown@example.com",
+        "phone": "07345678901",
+        "department": "Finance"
+    },
+    {
+        "id": "1004",
+        "firstName": "Sarah",
+        "lastName": "Wilson",
+        "email": "sarah.wilson@example.com",
+        "phone": "07456789012",
+        "department": "HR"
+    }
+]
