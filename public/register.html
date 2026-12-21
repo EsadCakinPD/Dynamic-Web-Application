@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js" defer></script>
+  <script src="js/register.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1 class="logo">Web App</h1>
+    <div class="themes">
+      <button type="button" class="theme-btn" data-theme="blue">Blue</button>
+      <button type="button" class="theme-btn" data-theme="green">Green</button>
+      <button type="button" class="theme-btn" data-theme="dark">Dark</button>
+    </div>
+  </header>
+
+  <main class="box">
+    <h2>Register</h2>
+    <form id="registerForm" novalidate>
+      <label for="firstName">First name</label>
+      <input type="text" id="firstName">
+      <span class="error" id="firstNameError"></span>
+
+      <label for="lastName">Last name</label>
+      <input type="text" id="lastName">
+      <span class="error" id="lastNameError"></span>
+
+      <label for="username">Username</label>
+      <input type="text" id="username">
+      <span class="error" id="usernameError"></span>
+
+      <label for="email">Email</label>
+      <input type="email" id="email">
+      <span class="error" id="emailError"></span>
+
+      <label for="password">Password</label>
+      <input type="password" id="password">
+      <span class="error" id="passwordError"></span>
+
+      <p id="message" class="error"></p>
+      <button type="submit">Register</button>
+    </form>
+    <p>Already registered? <a href="index.html">Login</a></p>
+  </main>
+</body>
+</html>
