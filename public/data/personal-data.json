@@ -1,0 +1,6 @@
+[
+  { "id": "1001", "firstName": "John",    "lastName": "Smith",   "email": "john.smith@example.com",    "phone": "07700 900101", "department": "IT" },
+  { "id": "1002", "firstName": "Emily",   "lastName": "Johnson", "email": "emily.johnson@example.com", "phone": "07700 900102", "department": "Marketing" },
+  { "id": "1003", "firstName": "Michael", "lastName": "Brown",   "email": "michael.brown@example.com", "phone": "07700 900103", "department": "Finance" },
+  { "id": "1004", "firstName": "Sarah",   "lastName": "Wilson",  "email": "sarah.wilson@example.com",  "phone": "07700 900104", "department": "HR" }
+]
