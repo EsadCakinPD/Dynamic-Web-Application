@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Info</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/personal-info.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1 class="logo">Web App</h1>
+    <div class="themes">
+      <button type="button" class="theme-btn" data-theme="blue">Blue</button>
+      <button type="button" class="theme-btn" data-theme="green">Green</button>
+      <button type="button" class="theme-btn" data-theme="dark">Dark</button>
+    </div>
+    <button type="button" id="logoutBtn">Logout</button>
+  </header>
+
+  <nav>
+    <ul id="menu">
+      <li data-item="home"><a href="home.html">Home</a></li>
+      <li data-item="personal"><a href="personal-info.html">Personal Info</a></li>
+      <li data-item="settings"><a href="settings.html">Settings</a></li>
+    </ul>
+  </nav>
+
+  <main class="box">
+    <h2>Personal Info</h2>
+    <form id="searchForm" novalidate>
+      <label for="personId">ID number</label>
+      <input type="text" id="personId" placeholder="e.g. 1001">
+
+      <label for="source">Data source</label>
+      <select id="source">
+        <option value="json">JSON file</option>
+        <option value="xml">XML file</option>
+      </select>
+
+      <p id="message" class="error"></p>
+      <button type="submit">Search</button>
+    </form>
+
+    <div id="result"></div>
+  </main>
+</body>
+</html>
