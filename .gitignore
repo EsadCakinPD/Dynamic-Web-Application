@@ -1,0 +1,5 @@
+# Installed packages (recreated with npm install)
+node_modules/
+
+# Local SQLite database with registered users (created automatically by server.js)
+users.db
