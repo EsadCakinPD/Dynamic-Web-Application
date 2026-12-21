@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js" defer></script>
+  <script src="js/login.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1 class="logo">Web App</h1>
+    <div class="themes">
+      <button type="button" class="theme-btn" data-theme="blue">Blue</button>
+      <button type="button" class="theme-btn" data-theme="green">Green</button>
+      <button type="button" class="theme-btn" data-theme="dark">Dark</button>
+    </div>
+  </header>
+
+  <main class="box">
+    <h2>Login</h2>
+    <form id="loginForm" novalidate>
+      <label for="username">Username</label>
+      <input type="text" id="username">
+
+      <label for="password">Password</label>
+      <input type="password" id="password">
+
+      <p id="message" class="error"></p>
+      <button type="submit">Login</button>
+    </form>
+    <p>Not registered? <a href="register.html">Create an account</a></p>
+  </main>
+</body>
+</html>
