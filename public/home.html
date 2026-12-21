@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js" defer></script>
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1 class="logo">Web App</h1>
+    <div class="themes">
+      <button type="button" class="theme-btn" data-theme="blue">Blue</button>
+      <button type="button" class="theme-btn" data-theme="green">Green</button>
+      <button type="button" class="theme-btn" data-theme="dark">Dark</button>
+    </div>
+    <button type="button" id="logoutBtn">Logout</button>
+  </header>
+
+  <nav>
+    <ul id="menu">
+      <li data-item="home"><a href="home.html">Home</a></li>
+      <li data-item="personal"><a href="personal-info.html">Personal Info</a></li>
+      <li data-item="settings"><a href="settings.html">Settings</a></li>
+    </ul>
+  </nav>
+
+  <main class="box">
+    <h2>Welcome, <span id="welcomeName"></span></h2>
+    <p>Use the menu to open <strong>Personal Info</strong> and find personal details by ID number.</p>
+    <p>In <strong>Settings</strong> you can choose which menu items are shown or hidden.</p>
+  </main>
+</body>
+</html>
