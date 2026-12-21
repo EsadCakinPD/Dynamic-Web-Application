@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<people>
+  <person id="1001">
+    <firstName>John</firstName>
+    <lastName>Smith</lastName>
+    <email>john.smith@example.com</email>
+    <phone>07700 900101</phone>
+    <department>IT</department>
+  </person>
+  <person id="1002">
+    <firstName>Emily</firstName>
+    <lastName>Johnson</lastName>
+    <email>emily.johnson@example.com</email>
+    <phone>07700 900102</phone>
+    <department>Marketing</department>
+  </person>
+  <person id="1003">
+    <firstName>Michael</firstName>
+    <lastName>Brown</lastName>
+    <email>michael.brown@example.com</email>
+    <phone>07700 900103</phone>
+    <department>Finance</department>
+  </person>
+  <person id="1004">
+    <firstName>Sarah</firstName>
+    <lastName>Wilson</lastName>
+    <email>sarah.wilson@example.com</email>
+    <phone>07700 900104</phone>
+    <department>HR</department>
+  </person>
+</people>
