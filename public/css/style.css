@@ -1,0 +1,94 @@
+/* style.css - colour schemes are made with CSS variables (AC 2.6).
+   Each theme class only changes the variables; the rest of the CSS stays the same. */
+
+.theme-blue {
+  --main: #1d4ed8;
+  --header: #1e3a8a;
+  --background: #eff6ff;
+  --box: #ffffff;
+  --text: #111827;
+}
+
+.theme-green {
+  --main: #15803d;
+  --header: #14532d;
+  --background: #f0fdf4;
+  --box: #ffffff;
+  --text: #111827;
+}
+
+.theme-dark {
+  --main: #60a5fa;
+  --header: #000000;
+  --background: #111827;
+  --box: #1f2937;
+  --text: #f9fafb;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  background: var(--header);
+  color: #ffffff;
+}
+
+.logo { margin: 0 auto 0 0; font-size: 22px; }
+
+nav { background: var(--box); border-bottom: 1px solid #cccccc; }
+nav ul { display: flex; gap: 5px; list-style: none; margin: 0; padding: 8px 20px; }
+nav a { display: block; padding: 8px 14px; color: var(--text); text-decoration: none; border-radius: 4px; }
+nav a:hover, nav a.active { background: var(--main); color: #ffffff; }
+
+.box {
+  max-width: 450px;
+  margin: 30px auto;
+  padding: 25px;
+  background: var(--box);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+label { display: block; margin-top: 12px; font-weight: bold; }
+
+input[type="text"], input[type="email"], input[type="password"], select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #999999;
+  border-radius: 4px;
+}
+
+input.invalid { border: 2px solid #dc2626; }
+
+.check { font-weight: normal; }
+.check input { margin-right: 6px; }
+
+button {
+  margin-top: 15px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 4px;
+  background: var(--main);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+header button { margin-top: 0; background: transparent; border: 1px solid #ffffff; }
+
+/* min-height keeps the layout still when an error message appears or disappears */
+.error { display: block; min-height: 18px; color: #dc2626; font-size: 14px; margin: 4px 0 0; }
+.note { font-size: 14px; color: gray; }
+
+table { width: 100%; margin-top: 20px; border-collapse: collapse; }
+td { padding: 6px; border-bottom: 1px solid #cccccc; }
+td:first-child { font-weight: bold; width: 40%; }
